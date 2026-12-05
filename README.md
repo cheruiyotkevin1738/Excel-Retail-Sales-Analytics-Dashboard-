@@ -65,7 +65,7 @@ The interactive dashboard includes:
 
 ## Dashboard Preview
 
-![Retail Sales Analytics Dashboard](Retail_Sales_Dashboard.png)
+![Retail Sales Analytics Dashboard](<Screenshot 2026-12-06 003209.png>)
 
 ## Key Analytical Areas
 
